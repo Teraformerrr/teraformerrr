@@ -1,86 +1,117 @@
-<h1 align="center">👋 Mohamed! 🏦 ✨</h1>
+<!-- =========================================================
+  Teraformerrr — Dark Professional Hacker Profile
+  Fixes broken stats images + mobile-friendly layout
+========================================================= -->
+
+<h1 align="center">Teraformerrr</h1>
 
 <p align="center">
-  Coding trading engines by day 🤖 &nbsp;|&nbsp; Building fintech for Dubai by night 🏙️ &nbsp;|&nbsp; Teaching code at Codédx 📚
+  Full Stack Developer • AI • Cyber Security • Dubai
 </p>
 
 <p align="center">
-  A Python-slinging, algo-trading, ML-obsessed builder on a mission to conquer markets and code! 🚀
+  Building reliable systems for trading, automation, and fintech — with a security-first mindset.
 </p>
 
 <br/>
 
 ---
 
-## ⚡ My Vibe Statement
+## ░▒▓ About Me ▓▒░
 
-🔥 💻 🧠 &nbsp;**Ultimate Flow State**
+I work on **production-minded software** across **full-stack engineering**, **applied AI**, and **security-aware architecture**.
 
-From slicing through Python like a samurai to backtesting strategies with ninja precision, I'm always chasing the next level. Building trading engines, teaching the next generation at Codédx, and shipping fintech for Dubai. Let's grind, trade, and vibe! 🚀
+- **Full Stack:** scalable apps, APIs, data pipelines
+- **AI:** feature engineering, model experiments, automation workflows
+- **Security mindset:** clean boundaries, safer defaults, defensive thinking
+
+I prefer systems that are **clear, maintainable, and measurable**.
 
 ---
 
-## 🚀 Tech Stack & Arsenal
-
-My toolkit for coding, trading, and slaying projects:
+## ░▒▓ Tech Stack ▓▒░
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=python,js,ts,react,nodejs,fastapi,tensorflow,mongodb,postgres,docker,linux,git" />
+  <img src="https://skillicons.dev/icons?i=python,js,ts,react,nodejs,fastapi,tensorflow,mongodb,postgres,docker,linux,git&theme=dark" />
 </p>
 
 <p align="left">
-  <img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Backtrader-FF6F00?style=flat-square&logoColor=white"/>
-  <img src="https://img.shields.io/badge/TradingView-1E88E5?style=flat-square&logo=tradingview&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Pine_Script-1E88E5?style=flat-square&logo=tradingview&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Telegram_Bot-2CA5E0?style=flat-square&logo=telegram&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Ollama-000000?style=flat-square&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Pandas-0b0f1a?style=flat-square&logo=pandas&logoColor=00FFB3"/>
+  <img src="https://img.shields.io/badge/Backtrader-0b0f1a?style=flat-square&logoColor=00FFB3"/>
+  <img src="https://img.shields.io/badge/TradingView-0b0f1a?style=flat-square&logo=tradingview&logoColor=00FFB3"/>
+  <img src="https://img.shields.io/badge/Pine%20Script-0b0f1a?style=flat-square&logoColor=00FFB3"/>
+  <img src="https://img.shields.io/badge/Telegram%20Bot-0b0f1a?style=flat-square&logo=telegram&logoColor=00FFB3"/>
+  <img src="https://img.shields.io/badge/Ollama-0b0f1a?style=flat-square&logoColor=00FFB3"/>
 </p>
 
 ---
 
-## 📊 GitHub Stats & Grind
+## ░▒▓ GitHub Activity ▓▒░
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight&hide_border=true" width="48%"/>
-  &nbsp;
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=YOUR_USERNAME&theme=tokyonight&hide_border=true" width="48%"/>
-</p>
+<div align="center">
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=tokyonight&hide_border=true" width="50%"/>
-</p>
+<!-- GitHub Stats (stable mirror) -->
+<img
+  src="https://github-readme-stats-sigma-five.vercel.app/api?username=teraformerrr&show_icons=true&theme=tokyonight&hide_border=true"
+  height="170"
+/>
 
----
+<!-- Streak (already working provider) -->
+<img
+  src="https://streak-stats.demolab.com?user=teraformerrr&theme=tokyonight&hide_border=true"
+  height="170"
+/>
 
-## ⚔️ Epic Projects & Quests
+<br/><br/>
 
-- 🧠 **GOD Engine V2** 🤖 — LSTM-powered Gold (XAUUSD) trading system. 937% returns over a 10-year backtest.
-- 💳 **Dubai Fintech App** 🏦 — Multi-currency payment platform built for Indian expats & tourists in the UAE.
-- 📊 **Arbitrage Trading Terminal** 📈 — React trading terminal with live order books, profit tracking & real-time stats.
-- 🔍 **SEO AI Analyzer** 🧩 — Self-hosted AI-powered SEO audit tool using local LLMs via Ollama.
-- 🤖 **Instagram Analytics AI** 📱 — AI-powered trend insights and analytics dashboard.
-- 🎓 **Codédx Platform** 💡 — My coding education platform. Teaching the next generation to build.
+<!-- Top Languages (stable mirror) -->
+<img
+  src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=teraformerrr&layout=compact&theme=tokyonight&hide_border=true"
+  height="170"
+/>
 
-*Level up with my [repos](https://github.com/teraformerrr)!*
-
----
-
-## 🎯 My Mission & Endgame
-
-🔥 **Grinding Now:** Perfecting the GOD Engine V2 LSTM model for live gold trading.<br/>
-🏆 **Ultimate Quest:** Build a fully automated AI-powered trading system.<br/>
-🚀 **Side Quests:** Scale Codédx · Launch Dubai Fintech App · Master AI × Finance × Automation.
+</div>
 
 ---
 
-## 🤝 Let's Team Up!
+## ░▒▓ Selected Projects ▓▒░
 
-Ready to vibe on fintech, trading systems, or code education? Hit me up! 🎯
+- **GOD Engine V2** — LSTM-based research system for XAUUSD strategy development and backtesting.
+- **Dubai Fintech App** — Multi-currency payment concept for expats and travelers in the UAE.
+- **Arbitrage Trading Terminal** — React dashboard with live metrics, profit tracking, and real-time monitoring.
+- **SEO AI Analyzer** — Self-hosted AI audit tool powered by local LLMs (Ollama).
+- **Instagram Analytics AI** — Trend insights and analytics dashboard.
+
+Explore more → https://github.com/teraformerrr
+
+---
+
+## ░▒▓ Contribution Graph ▓▒░
+
+<div align="center">
+
+<img
+  src="https://github-readme-activity-graph.vercel.app/graph?username=teraformerrr&theme=tokyo-night&hide_border=true"
+  alt="Contribution graph"
+/>
+
+</div>
+
+---
+
+## ░▒▓ Connect ▓▒░
 
 <p align="left">
-  <a href="https://www.linkedin.com/in/mrjdofficiall/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
-  <a href="https://x.com/shezanmist?s=21"><img src="https://img.shields.io/badge/Twitter%2FX-000000?style=for-the-badge&logo=x&logoColor=white"/></a>
-  <a href="https://t.me/teraformerrr"><img src="https://img.shields.io/badge/Telegram-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white"/></a>
-  <a href="mailto:jashify@protonmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a>
+  <a href="https://www.linkedin.com/in/mrjdofficiall/">
+    <img src="https://img.shields.io/badge/LinkedIn-0b0f1a?style=for-the-badge&logo=linkedin&logoColor=00FFB3"/>
+  </a>
+  <a href="https://x.com/shezanmist?s=21">
+    <img src="https://img.shields.io/badge/X-0b0f1a?style=for-the-badge&logo=x&logoColor=00FFB3"/>
+  </a>
+  <a href="https://t.me/teraformerrr">
+    <img src="https://img.shields.io/badge/Telegram-0b0f1a?style=for-the-badge&logo=telegram&logoColor=00FFB3"/>
+  </a>
+  <a href="mailto:jashify@protonmail.com">
+    <img src="https://img.shields.io/badge/Email-0b0f1a?style=for-the-badge&logo=gmail&logoColor=00FFB3"/>
+  </a>
 </p>
